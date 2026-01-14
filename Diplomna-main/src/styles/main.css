@@ -1,0 +1,80 @@
+:root{
+  --bg:#ffffff;
+  --text:#0f172a;
+  --muted:#475569;
+  --border:#e5e7eb;
+  --card:#ffffff;
+  --accent:#10b981;
+  --accentSoft: rgba(16,185,129,.12);
+}
+
+*{ box-sizing:border-box; }
+body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; color:var(--text); background:var(--bg); }
+
+.container{ max-width:1100px; margin:0 auto; padding:0 18px; }
+.muted{ color:var(--muted); }
+
+.topbar{ border-bottom:1px solid var(--border); background:#fff; }
+.topbar-inner{ display:flex; gap:14px; align-items:center; padding:12px 18px; }
+.logo{ font-weight:1000; font-size:18px; text-decoration:none; color:var(--text); }
+.nav{ display:flex; gap:10px; align-items:center; }
+.nav-right{ margin-left:auto; display:flex; gap:10px; align-items:center; }
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  box-shadow: 0 8px 26px rgba(15, 23, 42, .06);
+}
+
+.btn{
+  height:44px;
+  border:none;
+  border-radius:12px;
+  font-weight:900;
+  cursor:pointer;
+  background:var(--accent);
+  color:white;
+  padding:0 14px;
+}
+.btnSecondary{
+  height:44px;
+  border:1px solid var(--border);
+  border-radius:12px;
+  font-weight:900;
+  cursor:pointer;
+  background:#fff;
+  padding:0 14px;
+}
+.linkBtn{ display:inline-flex; align-items:center; justify-content:center; text-decoration:none; color:var(--text); }
+
+.field{ display:grid; gap:6px; }
+.field label{ font-weight:900; font-size:12px; color:var(--muted); }
+.field input,.field select{
+  height:42px; padding:0 12px;
+  border:1px solid var(--border); border-radius:12px; outline:none;
+}
+.field input:focus,.field select:focus{ border-color: rgba(16,185,129,.7); box-shadow:0 0 0 4px var(--accentSoft); }
+
+.hero{ padding:36px 0 22px; }
+.heroGrid{ display:grid; grid-template-columns: 1.15fr .85fr; gap:18px; align-items:start; }
+.hero h1{ margin:0 0 10px; font-size:42px; line-height:1.05; letter-spacing:-.02em; }
+.searchCard{ padding:16px; display:grid; gap:12px; }
+.infoBox{ padding:16px; }
+
+.pageTitle{ margin:18px 0; font-size:28px; }
+
+.doctorsLayout{ display:grid; grid-template-columns:280px 1fr; gap:16px; padding-bottom:40px; }
+.filtersCard{ padding:14px; display:grid; gap:12px; position: sticky; top: 14px; height: fit-content; }
+.listGrid{ display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:14px; }
+.doctorCard{ padding:14px; display:grid; gap:10px; }
+.badgeRow{ display:flex; gap:8px; flex-wrap:wrap; }
+.badge{ font-size:12px; padding:6px 10px; border-radius:999px; border:1px solid var(--border); background:#fff; color:var(--muted); }
+.row{ display:flex; gap:10px; align-items:center; }
+
+@media (max-width: 900px){
+  .heroGrid{ grid-template-columns:1fr; }
+  .doctorsLayout{ grid-template-columns:1fr; }
+  .filtersCard{ position: static; }
+}
+
